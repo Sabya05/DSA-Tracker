@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/Sabya05/DSA-Tracker/tree/master/1002-find-common-characters) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sabya05/DSA-Tracker/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1089-duplicate-zeros](https://github.com/Sabya05/DSA-Tracker/tree/master/1089-duplicate-zeros) |
+| [1539-kth-missing-positive-number](https://github.com/Sabya05/DSA-Tracker/tree/master/1539-kth-missing-positive-number) |
 | [2465-number-of-distinct-averages](https://github.com/Sabya05/DSA-Tracker/tree/master/2465-number-of-distinct-averages) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Sabya05/DSA-Tracker/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Sabya05/DSA-Tracker/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0611-valid-triangle-number](https://github.com/Sabya05/DSA-Tracker/tree/master/0611-valid-triangle-number) |
 | [0888-fair-candy-swap](https://github.com/Sabya05/DSA-Tracker/tree/master/0888-fair-candy-swap) |
+| [1539-kth-missing-positive-number](https://github.com/Sabya05/DSA-Tracker/tree/master/1539-kth-missing-positive-number) |
 ## Hash Function
 |  |
 | ------- |

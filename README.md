@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0228-summary-ranges](https://github.com/Sabya05/DSA-Tracker/tree/master/0228-summary-ranges) |
 | [0239-sliding-window-maximum](https://github.com/Sabya05/DSA-Tracker/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/Sabya05/DSA-Tracker/tree/master/0260-single-number-iii) |
+| [0303-range-sum-query-immutable](https://github.com/Sabya05/DSA-Tracker/tree/master/0303-range-sum-query-immutable) |
 | [0414-third-maximum-number](https://github.com/Sabya05/DSA-Tracker/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Sabya05/DSA-Tracker/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sabya05/DSA-Tracker/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Sabya05/DSA-Tracker/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Sabya05/DSA-Tracker/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sabya05/DSA-Tracker/tree/master/0232-implement-queue-using-stacks) |
+| [0303-range-sum-query-immutable](https://github.com/Sabya05/DSA-Tracker/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/Sabya05/DSA-Tracker/tree/master/0705-design-hashset) |
 ## Simulation
 |  |
@@ -312,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Sabya05/DSA-Tracker/tree/master/0303-range-sum-query-immutable) |
 | [0523-continuous-subarray-sum](https://github.com/Sabya05/DSA-Tracker/tree/master/0523-continuous-subarray-sum) |
 ## Sliding Window
 |  |

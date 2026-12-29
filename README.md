@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Sabya05/DSA-Tracker/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/Sabya05/DSA-Tracker/tree/master/1539-kth-missing-positive-number) |
 | [1652-defuse-the-bomb](https://github.com/Sabya05/DSA-Tracker/tree/master/1652-defuse-the-bomb) |
+| [1732-find-the-highest-altitude](https://github.com/Sabya05/DSA-Tracker/tree/master/1732-find-the-highest-altitude) |
 | [2465-number-of-distinct-averages](https://github.com/Sabya05/DSA-Tracker/tree/master/2465-number-of-distinct-averages) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Sabya05/DSA-Tracker/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Sabya05/DSA-Tracker/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -322,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Sabya05/DSA-Tracker/tree/master/0724-find-pivot-index) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Sabya05/DSA-Tracker/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1480-running-sum-of-1d-array](https://github.com/Sabya05/DSA-Tracker/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/Sabya05/DSA-Tracker/tree/master/1732-find-the-highest-altitude) |
 ## Sliding Window
 |  |
 | ------- |

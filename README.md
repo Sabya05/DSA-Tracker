@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/Sabya05/DSA-Tracker/tree/master/0869-reordered-power-of-2) |
 | [0888-fair-candy-swap](https://github.com/Sabya05/DSA-Tracker/tree/master/0888-fair-candy-swap) |
 | [1002-find-common-characters](https://github.com/Sabya05/DSA-Tracker/tree/master/1002-find-common-characters) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Sabya05/DSA-Tracker/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2465-number-of-distinct-averages](https://github.com/Sabya05/DSA-Tracker/tree/master/2465-number-of-distinct-averages) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Sabya05/DSA-Tracker/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Sabya05/DSA-Tracker/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/Sabya05/DSA-Tracker/tree/master/1002-find-common-characters) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Sabya05/DSA-Tracker/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1544-make-the-string-great](https://github.com/Sabya05/DSA-Tracker/tree/master/1544-make-the-string-great) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Sabya05/DSA-Tracker/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/Sabya05/DSA-Tracker/tree/master/2000-reverse-prefix-of-word) |
 ## Stack
 |  |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Sabya05/DSA-Tracker/tree/master/0594-longest-harmonious-subsequence) |
 | [0819-most-common-word](https://github.com/Sabya05/DSA-Tracker/tree/master/0819-most-common-word) |
 | [0869-reordered-power-of-2](https://github.com/Sabya05/DSA-Tracker/tree/master/0869-reordered-power-of-2) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Sabya05/DSA-Tracker/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
@@ -333,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Sabya05/DSA-Tracker/tree/master/0239-sliding-window-maximum) |
 | [0594-longest-harmonious-subsequence](https://github.com/Sabya05/DSA-Tracker/tree/master/0594-longest-harmonious-subsequence) |
 | [1652-defuse-the-bomb](https://github.com/Sabya05/DSA-Tracker/tree/master/1652-defuse-the-bomb) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Sabya05/DSA-Tracker/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
